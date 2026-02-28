@@ -1,0 +1,96 @@
+@use 'variables' as *;
+
+.Header {
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center; 
+    font-family: $font-main;
+}
+
+.HeadBody {
+    text-align: center; 
+    padding: 10px; 
+    max-width: 800px; 
+    margin: 0 auto; 
+    font-family: $font-main; 
+    line-height: 1.6; 
+    color: $textHeadColor;
+}
+
+.HeadFotter {
+    text-align: center;
+    font-family: $font-main;
+    color: $textHeadColor;
+    position: relative;
+    top: -5px;
+}
+
+.Main {
+    display: flex;
+    flex-direction: row;
+    margin-top: 18px;
+    gap: 50px;
+    justify-content: space-around;
+}
+
+.Card {
+    display: flex;
+    flex-direction: column;
+    height: 450px;
+    width: 300px;
+    border: 2px solid #d9d5cf;
+    border-top: 3px solid #f57546;
+}
+
+.CardTitle {
+    font-weight: 700;
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.5);
+    color: $CardTitleColor;
+    font-family: $CardTitle;
+    font-size: 21px;
+    text-align: center;
+    margin-top: 26px;
+}
+
+.Svg {
+    display: flex;
+    justify-content: center; 
+    margin-bottom: 40px;
+    margin-top: 10px;
+    position: relative;
+
+    i {
+        font-size: 40px;      
+        color: #000;          
+        transition: 0.3s;     
+
+        &:hover {
+            color: #e74c3c;   
+            transform: scale(1.1); 
+        }
+    }
+}
+
+.Svg::after {
+    content: "";
+    width: 50%;
+    height: 5px;
+    background-color: #f57546;
+    position: absolute;
+    top: 50px;
+}
+
+.Firstbody {
+    color: gray;
+    max-width: 251px;
+    margin-left: 20px;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.Secondbody {
+    color: gray;
+    max-width: 251px;
+    margin-left: 20px;
+    font-size: 19px;
+}
